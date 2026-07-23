@@ -1,5 +1,5 @@
 # Piano_py
-通过代码模拟钢琴发声与衰减
+通过代码模拟钢琴发声与衰减  
 Simulating piano sound generation and decay via code.
 
 
