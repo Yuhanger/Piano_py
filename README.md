@@ -7,5 +7,23 @@ Simulating piano sound generation and decay via code.
   <img width="492" height="341" alt="image" src="https://github.com/user-attachments/assets/2bc2c0bf-34aa-4f68-b9b6-8f871dd0d963" />
 </p>
 
- 💡 **提示:** 使用 `xxx` 安装依赖
-> ⚠️ **警告:** 声音小一点
+
+## ⚠️ Hardware Compatibility
+This image is **bare-metal only**. It
+* **Supported:** Raspberry 
+* **NOT Supported:** Raspberr
+* **NOT Supported:** Virtual
+
+## 🚀 Features
+* Full 
+* Optimized 
+* Stripped 
+
+## 💾 How to Install
+1. **Download:** Grab the lates
+2. **Extract:** Unzip
+3. **Flash:** Use **Raspberry Pi Imager** or 
+4. **Boot:** Insert 
+
+ 💡 提示
+ > 🛠️ **警告:** 声音小一点
